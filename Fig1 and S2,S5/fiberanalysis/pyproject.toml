@@ -1,0 +1,28 @@
+[project]
+name = 'fiberanalysis'
+version = '0.0.1'
+authors = [{name="Zach McKenzie", email="mineurs-torrent0x@icloud.com"}]
+description = "Analysis of Imaris image data"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3 :: Only",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Indepedent"
+    ]
+dependencies = [
+  "numpy",
+  "seaborn",
+  "tqdm",
+  "scipy",
+  "matplotlib",
+  "pandas",
+  "numba",
+]
+
+[build-system]
+requires = ["setuptools>=62.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 120
